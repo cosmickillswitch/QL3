@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#dcebff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101a38" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Not "black-translucent": iOS then lays the app out short and leaves a dead strip at the bottom (WebKit bug 313800). -->
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Questlog</title>
+<meta name="claude:search" content="Questlog is a personal life-planner app styled as a role-playing game. It has a quest log to-do list, day planner, diary, mood and karma tracker, meditation timer with soundscapes, food and workout logs, and skill constellations. An avatar appears in 8-bit or anime scenes over a frosted glass interface.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pixelify+Sans:wght@500;600&family=RocknRoll+One&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="backdrop" aria-hidden="true"></div>
+<div id="app">
+  <main id="view" tabindex="-1"></main>
+  <nav id="nav" aria-label="Sections">
+    <div class="brand">Questlog</div>
+    <div id="navLevel" title="Character level"></div>
+  </nav>
+</div>
+<div id="overlay"></div>
+<div id="sheets"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="core.js"></script>
+<script src="data.js"></script>
+<script src="pixel.js"></script>
+<script src="anime.js"></script>
+<script src="anime-scenes.js"></script>
+<script src="media.js"></script>
+<script src="people.js"></script>
+<script src="karma.js"></script>
+<script src="wardrobe.js"></script>
+<script src="quests.js"></script>
+<script src="plan.js"></script>
+<script src="diary.js"></script>
+<script src="thoughts.js"></script>
+<script src="sound.js"></script>
+<script src="meditate.js"></script>
+<script src="food.js"></script>
+<script src="train.js"></script>
+<script src="skills.js"></script>
+<script src="stats.js"></script>
+<script src="home.js"></script>
+<script src="app.js"></script>
+<script>try{if('serviceWorker' in navigator)addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}})}catch(e){}</script>
+</body>
+</html>
